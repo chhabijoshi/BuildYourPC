@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BuildYourPC</title>
+  <link rel="stylesheet" href="/mainpage.css" />
+  <head>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+
+  
+
+</head>
+<body>
+ <header>
+  <div class="logo">🖥️ BuildYourPC</div>
+  <nav>
+    <a href="http://localhost:8000/BuildYourPC/browse">Browse</a>
+    <a href="http://localhost:8000/BuildYourPC/BuildGuides">Build Guides</a>
+    <a href="http://localhost:8000/BuildYourPC/CompletedBuilds">Completed Builds</a>
+    <a href="#">Forums</a>
+  </nav>
+
+  <div class="header-right">
+    <input type="text" placeholder="Search products..." class="search-bar" />
+    
+    <!-- USER ICON -->
+    <div class="user-menu">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" class="user-icon" alt="User" />
+
+      <!-- DROPDOWN MENU -->
+      <div class="dropdown">
+        <a href="#">👤 Profile</a>
+        <a href="#">⚙️ Settings</a>
+        <a href="#">🛒 My Cart</a>
+        <a href="#">🚪 Logout</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+  <section class="hero">
+    <h1>Build Your Perfect PC</h1>
+    <p>Choose from thousands of parts with real-time compatibility checking and pricing</p>
+   <div class="buttons">
+  <form action="http://localhost:8000/BuildYourPC/SystemBuild" method="GET">
+    <button type="submit" class="start">Start a System Build →</button>
+  </form>
+
+  <button class="browse">Browse Completed Builds</button>
+</div>
+
+  </section>
+
+  
+
+   <section class="components">
+    <h2>Browse By Component</h2>
+    <p>Select a component category to start building</p>
+
+    <div class="component-grid">
+      <div class="card"><span class="material-symbols-outlined">memory</span><h3>CPU</h3><p>1,247 items</p></div>
+      <div class="card"><span class="material-symbols-outlined">memory</span><h3>Motherboard</h3><p>892 items</p></div>
+      <div class="card"><span class="material-symbols-outlined">hard_drive</span><h3>Memory</h3><p>1,543 items</p></div>
+        <div class="card">
+    <span class="material-symbols-outlined">storage</span>
+    <h3>Storage</h3>
+    <p>2,156 items</p>
+  </div>
+      <div class="card"><span class="material-symbols-outlined">
+mimo
+</span><h3>Video Card</h3><p>743 items</p></div>
+      <div class="card"><span class="material-symbols-outlined">
+electric_bolt
+</span><h3>Power Supply</h3><p>654 items</p></div>
+      <div class="card"><span class="material-symbols-outlined">
+mode_fan_off
+</span><h3>Case</h3><p>1,021 items</p></div>
+      <div class="card"><span class="material-symbols-outlined">
+ac_unit
+</span><h3>CPU Cooler</h3><p>487 items</p></div>
+      <div class="card"><span class="material-symbols-outlined">
+desktop_windows
+</span><h3>Monitor</h3><p>934 items</p></div>
+      <div class="card"><span class="material-symbols-outlined">
+keyboard_alt
+</span><h3>Keyboard</h3><p>612 items</p></div>
+      <div class="card"><span class="material-symbols-outlined">
+mouse
+</span><h3>Mouse</h3><p>521 items</p></div>
+      <div class="card"><span class="material-symbols-outlined">
+headset_mic
+</span><h3>Headphones</h3><p>389 items</p></div>
+    </div>
+  </section>
+    
+  <section class="featured-builds">
+  <div class="featured-header">
+    <h2>Featured Builds</h2>
+    <a href="#" class="view-all">View All 🔼</a>
+  </div>
+  <p class="featured-subtitle">Explore builds from our community</p>
+
+  <div class="featured-grid">
+    <div class="build-card">
+      <div class="build-img">
+        <img src="https://preview.redd.it/fhq54a7n1si61.jpg?width=1080&crop=smart&auto=webp&s=d4ec87dbce198f7f481b3a90618749d3a596d470" alt="Gaming PC">
+        <span class="rating">⭐ 4.8</span>
+      </div>
+      <div class="build-info">
+        <h3>Entry Level Gaming PC</h3>
+        <p>Ryzen 5 5600 • RTX 3060 • 16GB RAM</p>
+        <div class="price-row">
+          <span class="price">$650</span>
+          <span class="by">by BuildMaster</span>
+        </div>
+        <button class="view-btn">View Build</button>
+      </div>
+    </div>
+
+    <div class="build-card">
+      <div class="build-img">
+        <img src="https://www.makerstations.io/content/images/2024/06/ferdinando-marrone-desk-setup-02-1.jpg" alt="Workstation">
+        <span class="rating">⭐ 4.9</span>
+      </div>
+      <div class="build-info">
+        <h3>High-End Workstation</h3>
+        <p>Ryzen 9 7950X • RTX 4080 • 64GB RAM</p>
+        <div class="price-row">
+          <span class="price">$2,450</span>
+          <span class="by">by ProBuilder</span>
+        </div>
+        <button class="view-btn">View Build</button>
+      </div>
+    </div>
+
+   <div class="build-card">
+  <div class="build-img">
+    <iframe
+      id="build-video"
+      src="https://www.youtube.com/embed/lxpi1_kAbd0?enablejsapi=1&mute=1"
+      title="Compact Build Video"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+    <span class="rating">⭐ 4.7</span>
+  </div>
+  <div class="build-info">
+    <h3>Compact Gaming Build</h3>
+    <p>Intel i5-13600K • RTX 4060 Ti • 32GB RAM</p>
+    <div class="price-row">
+      <span class="price">$1,200</span>
+      <span class="by">by ITXFanatic</span>
+    </div>
+    <button class="view-btn">View Build</button>
+  </div>
+</div>
+
+  </div>
+</section>
+
+<section class="why-choose">
+  <div class="why-header">
+    <h2>Why Choose BuildYourPC?</h2>
+    <p>The most trusted platform for building your PC</p>
+  </div>
+
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">✅</div>
+      <h3>Compatibility Verification</h3>
+      <p>Automatic compatibility checking ensures all your parts work together seamlessly.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="why-icon">📉</div>
+      <h3>Price Tracking</h3>
+      <p>Track prices across multiple retailers and get alerts when prices drop.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="why-icon">🔧</div>
+      <h3>Build Guides</h3>
+      <p>Step-by-step guides and expert recommendations for every budget.</p>
+    </div>
+
+    <div class="why-card">
+      <div class="why-icon">👥</div>
+      <h3>Community Driven</h3>
+      <p>Learn from thousands of completed builds shared by our community.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section brand">
+      <h2><span class="footer-logo">🧩</span> PCPartPicker</h2>
+      <p>
+        The best place to build and share your PC builds with compatibility checking and price comparison.
+      </p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Products</h3>
+      <ul>
+        <li><a href="#">System Builder</a></li>
+        <li><a href="#">Browse Parts</a></li>
+        <li><a href="#">Build Guides</a></li>
+        <li><a href="#">Completed Builds</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Community</h3>
+      <ul>
+        <li><a href="#">Forums</a></li>
+        <li><a href="#">Discord</a></li>
+        <li><a href="#">Build Showcase</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Support</h3>
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <hr />
+
+  <div class="footer-bottom">
+    <p>© 2024 PCPartPicker. All rights reserved.</p>
+    <div class="footer-right">
+     
+    </div>
+  </div>
+</footer>
+<script src="/mainpage.js"></script>
+
+  
+</body>
+</html>
+
+

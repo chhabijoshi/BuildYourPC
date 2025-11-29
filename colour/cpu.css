@@ -1,0 +1,391 @@
+/* ===== GLOBAL BODY ===== */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #000;
+  color: #f5f5f5;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #121212;
+  color: white;
+  padding: 20px 50px;
+  margin-top: 10px;
+  border-bottom: 1px solid #222;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.chip-icon {
+  width: 22px;
+  height: 22px;
+  background-color: #ff6600;
+  border: 3px solid #121212;
+  box-shadow: 0 0 0 2px #ff6600;
+  margin-right: 10px;
+}
+
+/* ===== SEARCH BAR ===== */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: #1e1e1e;
+  border-radius: 25px;
+  padding: 6px 14px;
+  width: 300px;
+}
+
+.search-bar input {
+  background: none;
+  border: none;
+  outline: none;
+  color: #ccc;
+  width: 100%;
+  font-size: 16px;
+}
+
+.search-bar button {
+  background: none;
+  border: none;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* ===== NAV LINKS ===== */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  color: #ff6600;
+}
+
+.user-icon i {
+  font-size: 22px;
+  color: white;
+  cursor: pointer;
+}
+
+/* ===== CPU SECTION ===== */
+.cpu-section {
+  background-color: #1a1a1a;
+  padding: 50px;
+  border-radius: 10px;
+  max-width: 1100px;
+  margin: 60px auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== CPU HEADER ===== */
+.cpu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.cpu-header h2 {
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+}
+
+.cpu-header i {
+  color: #ff6600;
+  font-size: 28px;
+}
+
+/* ===== CPU INFO BOX ===== */
+.cpu-info {
+  background-color: #222;
+  padding: 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-bottom: 35px;
+  line-height: 1.7;
+  color: #ccc;
+}
+
+.info-links {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.info-links a {
+  color: #ff6600;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.info-links a:hover {
+  text-decoration: underline;
+}
+
+/* ===== FILTER SECTIONS ===== */
+.filter-group {
+  margin-bottom: 40px;
+}
+
+.filter-group h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+/* ===== RADIO FILTER BUTTONS ===== */
+.filter-options {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.filter-option {
+  flex: 1;
+  cursor: pointer;
+}
+
+.filter-option input[type="radio"] {
+  display: none; /* hide default radio */
+}
+
+/* Default style for filter box */
+.filter-option span {
+  display: block;
+  background-color: #2b2b2b;
+  color: #fff;
+  border: 2px solid #444;
+  border-radius: 10px;
+  text-align: center;
+  padding: 14px 0;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+/* Hover effect */
+.filter-option span:hover {
+  border-color: #ff3300;
+  color: #ff3300;
+}
+
+/* Selected (checked) */
+.filter-option input[type="radio"]:checked + span {
+    /* full red background */
+  color: #fff;
+  border-color: #ff3300;
+  border-radius: 16px;          /* smoother rounded corners */
+  box-shadow: 0 0 10px rgba(255, 51, 0, 0.4);
+  transform: scale(0.93);       /* smaller size on select */
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .filter-options {
+    flex-direction: column;
+  }
+
+  .filter-option span {
+    width: 100%;
+  }
+
+  .cpu-section {
+    padding: 30px;
+  }
+
+  .cpu-header h2 {
+    font-size: 24px;
+  }
+}
+/* ===== CPU TABLE STYLING ===== */
+.cpu-list-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 60px auto;
+  background-color: #1b1b1b;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+  font-family: "Inter", sans-serif;
+  color: #fff;
+}
+
+.cpu-list {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.1rem;
+}
+
+.cpu-list thead {
+  background-color: #2a2a2a;
+}
+
+.cpu-list th {
+  text-align: left;
+  padding: 14px 18px;
+  color: #f2b35c;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.cpu-list tbody tr {
+  background-color: #1b1b1b;
+  border-bottom: 1px solid #333;
+  transition: background-color 0.3s ease;
+}
+
+.cpu-list tbody tr:hover {
+  background-color: #292929;
+}
+
+.cpu-list td {
+  padding: 14px 18px;
+  vertical-align: middle;
+  text-align: left;
+}
+
+.cpu-list td img {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Add Button Styling */
+.add-btn {
+  background-color: #ff6600;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background-color: #ff8533;
+  transform: scale(1.05);
+}
+
+/* ===== CPU TABLE STYLING (UPDATED) ===== */
+.cpu-list-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto; /* moved up (was 60px) */
+  background-color: #1b1b1b;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 0 18px rgba(0, 0, 0, 0.7);
+  font-family: "Inter", sans-serif;
+  color: #fff;
+  transform: translateY(-40px); /* shifts upward */
+}
+
+.cpu-list {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.25rem; /* increased text size */
+}
+
+.cpu-list thead {
+  background-color: #2a2a2a;
+}
+
+.cpu-list th {
+  text-align: left;
+  padding: 16px 20px; /* increased padding */
+  color: #f2b35c;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+.cpu-list tbody tr {
+  background-color: #1b1b1b;
+  border-bottom: 1px solid #333;
+  transition: background-color 0.3s ease;
+}
+
+.cpu-list tbody tr:hover {
+  background-color: #292929;
+}
+
+.cpu-list td {
+  padding: 16px 20px; /* more spacing inside rows */
+  vertical-align: middle;
+  text-align: left;
+}
+
+.cpu-list td img {
+  width: 60px; /* increased image size */
+  height: 60px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Add Button Styling */
+.add-btn {
+  background-color: #ff6600;
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background-color: #ff8533;
+  transform: scale(1.07);
+}
+/* ===== CART ICON STYLING ===== */
+.cart-icon {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  background-color: #ff6600;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.cart-icon i {
+  font-size: 18px;
+}
+
+.cart-icon:hover {
+  background-color: #ff8533;
+  transform: scale(1.05);
+}
+
+.cart-label {
+  font-weight: 600;
+  font-size: 15px;
+}

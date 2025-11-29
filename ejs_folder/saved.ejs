@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saved Items</title>
+  <link rel="stylesheet" href="/saved.css" />
+
+  <!-- Stop caching -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <script>window.onunload = function(){};</script>
+
+</head>
+<body>
+  <div class="container">
+    <h1>Saved Items 🛒</h1>
+
+    <% if (cart && cart.length > 0) { %>
+      <div class="cart-list">
+        <% cart.forEach(function(c) { %>
+          <div class="cart-item">
+            <img src="<%= c.imageUrl || c.image %>" alt="<%= c.product %>" />
+            <div class="info">
+              <h2><%= c.product %></h2>
+              <p class="price">$<%= c.price %></p>
+            </div>
+            <div class="actions">
+              <button class="btn remove" onclick="removeItem('<%= c._id %>')">Remove</button>
+              <button class="btn buy" onclick="buyItem('<%= c._id %>')">Buy</button>
+
+            </div>
+          </div>
+        <% }); %>
+      </div>
+    <% } else { %>
+      <p class="empty">No items saved yet 😢</p>
+    <% } %>
+  </div>
+
+  <script>
+    function removeItem(id) {
+      window.location.href = `/BuildYourPC/SystemBuild/cart/remove/${id}`;
+    }
+
+    function buyItem(id) {
+      window.location.href = `/BuildYourPC/SystemBuild/buy/${id}`;
+    }
+    function buyItem(id) {
+  window.location.href = `/BuildYourPC/SystemBuild/cart/buy/${id}`;
+}
+
+
+    // ✅ This part ensures back button never shows old cache
+    window.addEventListener("pageshow", (event) => {
+      const navEntries = performance.getEntriesByType("navigation");
+      const navType = navEntries.length ? navEntries[0].type : null;
+      if (event.persisted || navType === "back_forward") {
+        console.log("Reload triggered due to back navigation");
+        window.location.href = window.location.href; // hard reload
+      }
+    });
+  </script>
+</body>
+</html>
+
+
+

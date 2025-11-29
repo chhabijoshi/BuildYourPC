@@ -1,0 +1,658 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #222;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.3rem;
+  color: #003cff;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.search-bar {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #135efb, #0052cc);
+  color: white;
+  text-align: center;
+  padding: 140px 20px; /* increased height */
+}
+
+.hero h1 {
+  font-size: 3.5rem; /* bigger main heading */
+  margin-bottom: 25px;
+  font-weight: 800;
+}
+
+.hero p {
+  font-size: 1.6rem; /* increased font size under blue */
+  margin-bottom: 50px;
+  line-height: 1.6;
+}
+
+.buttons button {
+  padding: 16px 30px;
+  font-size: 1.1rem;
+  margin: 0 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.start {
+  background: #fff;
+  color: #135efb;
+  font-weight: 600;
+}
+
+.browse {
+  background: transparent;
+  border: 2px solid #fff;
+  color: white;
+  font-weight: 600;
+}
+
+/* Browse Section */
+.browse {
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.browse h2 {
+  font-size: 2.8rem; /* bigger heading */
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: black;
+}
+
+.browse p {
+  font-size: 1.3rem;
+  color: #555;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f7f9fc;
+  color: #222;
+}
+
+/* Section */
+.components {
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.components h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.components p {
+  font-size: 1.3rem;
+  color: #666;
+  margin-bottom: 50px;
+}
+
+/* Grid Layout */
+.component-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Each Card */
+.card {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 40px 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+/* Icon Style */
+.card i {
+  font-size: 2.8rem;
+  color: #2b6eff;
+  background: #eaf0ff;
+  padding: 15px;
+  border-radius: 10px;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+/* Text */
+.card h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.card p {
+  color: #666;
+  font-size: 1rem;
+}
+
+/* --- Featured Builds Section --- */
+.featured-builds {
+  padding: 60px 80px;
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+.featured-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.featured-header h2 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #0d1a33;
+}
+
+.featured-subtitle {
+  color: #5f6b7a;
+  font-size: 20px;
+  margin-bottom: 40px;
+}
+
+.view-all {
+  text-decoration: none;
+  color: #2a5bff;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.featured-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: flex-start;
+}
+
+.build-card {
+  width: 340px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.25s ease;
+}
+
+.build-card:hover {
+  transform: translateY(-5px);
+}
+
+.build-img {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.build-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rating {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 4px 10px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.build-info {
+  padding: 20px;
+}
+
+.build-info h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.build-info p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.price {
+  color: #007c2e;
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.by {
+  font-size: 14px;
+  color: #888;
+}
+
+.view-btn {
+  background: #2a5bff;
+  border: none;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.view-btn:hover {
+  background: #1740c7;
+}
+
+/* --- WHY CHOOSE SECTION --- */
+.why-choose {
+  background-color: #f9fbfd;
+  padding: 80px 60px;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.why-header h2 {
+  font-size: 42px;
+  color: #0d1a33;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.why-header p {
+  font-size: 18px;
+  color: #5f6b7a;
+  margin-bottom: 50px;
+}
+
+.why-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.why-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  padding: 40px 30px;
+  text-align: left;
+  width: 260px;
+  transition: transform 0.2s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-6px);
+}
+
+.why-icon {
+  background: #e8efff;
+  color: #2a5bff;
+  font-size: 28px;
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.why-card h3 {
+  font-size: 20px;
+  color: #0d1a33;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.why-card p {
+  font-size: 16px;
+  color: #5f6b7a;
+  line-height: 1.5;
+}
+
+/* --- FOOTER SECTION --- */
+.footer {
+  background-color: #0b1220;
+  color: #d0d6e1;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 60px 80px 30px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 180px;
+}
+
+.footer-section h2 {
+  color: #fff;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.footer-section p {
+  font-size: 15px;
+  color: #b4bccb;
+  line-height: 1.6;
+  max-width: 280px;
+}
+
+.footer-section h3 {
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin: 8px 0;
+}
+
+.footer-section ul li a {
+  color: #c3c8d4;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-section ul li a:hover {
+  color: #4e8cff;
+}
+
+.footer hr {
+  border: 0;
+  height: 1px;
+  background: #1a2233;
+  margin-bottom: 20px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  color: #8e96a6;
+  font-size: 14px;
+}
+
+.footer-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* --- MADE BY BOLT AI TAG --- */
+.made-by {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  color: #0b1220;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 2px 5px rgba(255,255,255,0.1);
+}
+
+.bolt-logo {
+  margin-right: 6px;
+  font-size: 16px;
+  color: #000;
+}
+
+.footer-logo {
+  color: #4e8cff;
+  margin-right: 4px;
+}
+
+.card .material-symbols-outlined {
+  font-size: 48px; /* increase icon size */
+  color: #3b82f6;  /* optional: keeps that nice blue tone */
+}
+
+.build-img iframe {
+  width: 100%;
+  height: 300px; /* increased from 220px */
+  border-radius: 10px;
+  object-fit: cover;
+}
+.build-img {
+  position: relative;
+  width: 100%;
+}
+
+.build-img iframe {
+  width: 100%;
+  height: 320px;
+  border-radius: 10px;
+}
+
+.build-img .rating {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+.build-img {
+  position: relative;
+  width: 100%;
+  height: 320px; /* or whatever height you want */
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.build-img iframe {
+  position: absolute;
+  top: -15%; /* moves video up to hide black bar */
+  left: 0;
+  width: 100%;
+  height: 130%; /* zooms slightly to remove black borders */
+  border: none;
+}
+
+/* --- RESPONSIVE DESIGN --- */
+
+/* Tablets (≤ 992px) */
+@media (max-width: 992px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+  }
+
+  .featured-grid {
+    justify-content: center;
+  }
+
+  .build-card {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+/* Mobile (≤ 600px) */
+@media (max-width: 600px) {
+  header {
+    padding: 10px 20px;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .hero {
+    padding: 80px 15px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .buttons button {
+    display: block;
+    margin: 10px auto;
+    width: 80%;
+  }
+
+  .featured-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .featured-builds {
+    padding: 40px 20px;
+  }
+
+  .why-grid,
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .why-card,
+  .footer-section {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+/* Header right section (search + user icon) */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* User icon */
+.user-menu {
+  position: relative;
+}
+
+.user-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.user-icon:hover {
+  transform: scale(1.05);
+}
+
+/* Dropdown menu */
+.dropdown {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  display: none;
+  flex-direction: column;
+  min-width: 160px;
+  overflow: hidden;
+  z-index: 100;
+}
+
+.dropdown a {
+  padding: 12px 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.dropdown a:hover {
+  background: #f5f5f5;
+}
+.buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center; /* or left/right if you prefer */
+}
+
+.buttons form {
+  display: inline; /* so it doesn't break layout */
+}
